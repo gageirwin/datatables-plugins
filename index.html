@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Basic Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+        href="https://cdn.datatables.net/v/bs5/jszip-3.10.1/dt-2.3.5/af-2.7.1/b-3.2.5/b-colvis-3.2.5/b-html5-3.2.5/b-print-3.2.5/cr-2.1.2/cc-1.1.1/date-1.6.1/fc-5.0.5/fh-4.0.5/kt-2.12.2/r-3.0.7/rg-1.6.0/rr-1.5.0/sc-2.4.3/sb-1.8.4/sp-2.3.5/sl-3.1.3/sr-1.4.3/datatables.min.css"
+        rel="stylesheet" integrity="sha384-ckNiw+3dpY2OOPkdqx1vW1mZaoZF56tas+/+rZWYxMmfxqUhFJeo4YIVMAEmolud"
+        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link href="index.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="card card-body mt-3">
+            <table id="example" class="table table-striped" width="100%">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>001</td>
+                        <td>Alice Johnson!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!</td>
+                        <td>Math</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>Bob Smith</td>
+                        <td>Science</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>003</td>
+                        <td>Carol White</td>
+                        <td>History</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <td>004</td>
+                        <td>David Brown</td>
+                        <td>English</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>005</td>
+                        <td>Emma Davis</td>
+                        <td>Math</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>006</td>
+                        <td>Frank Wilson</td>
+                        <td>Science</td>
+                        <td>C+</td>
+                    </tr>
+                    <tr>
+                        <td>007</td>
+                        <td>Grace Lee</td>
+                        <td>History</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>008</td>
+                        <td>Henry Clark</td>
+                        <td>English</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <td>009</td>
+                        <td>Ivy Lewis</td>
+                        <td>Math</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>010</td>
+                        <td>Jack Hall</td>
+                        <td>Science</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>011</td>
+                        <td>Karen Young</td>
+                        <td>History</td>
+                        <td>B-</td>
+                    </tr>
+                    <tr>
+                        <td>012</td>
+                        <td>Liam King</td>
+                        <td>English</td>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>013</td>
+                        <td>Mia Scott</td>
+                        <td>Math</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>014</td>
+                        <td>Noah Adams</td>
+                        <td>Science</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>015</td>
+                        <td>Olivia Baker</td>
+                        <td>History</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>016</td>
+                        <td>Paul Carter</td>
+                        <td>English</td>
+                        <td>B</td>
+                    </tr>
+                    <tr>
+                        <td>017</td>
+                        <td>Quinn Evans</td>
+                        <td>Math</td>
+                        <td>C+</td>
+                    </tr>
+                    <tr>
+                        <td>018</td>
+                        <td>Ruby Foster</td>
+                        <td>Science</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <td>019</td>
+                        <td>Sam Green</td>
+                        <td>History</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>020</td>
+                        <td>Tina Harris</td>
+                        <td>English</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>021</td>
+                        <td>Uma Johnson</td>
+                        <td>Math</td>
+                        <td>B-</td>
+                    </tr>
+                    <tr>
+                        <td>022</td>
+                        <td>Victor Lee</td>
+                        <td>Science</td>
+                        <td>C</td>
+                    </tr>
+                    <tr>
+                        <td>023</td>
+                        <td>Wendy Moore</td>
+                        <td>History</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>024</td>
+                        <td>Xavier Nelson</td>
+                        <td>English</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td>025</td>
+                        <td>Yara Ortiz</td>
+                        <td>Math</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <td>026</td>
+                        <td>Zane Perez</td>
+                        <td>Science</td>
+                        <td>B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"
+        integrity="sha384-VFQrHzqBh5qiJIU0uGU5CIW3+OWpdGGJM9LBnGbuIH2mkICcFZ7lPd/AAtI7SNf7"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"
+        integrity="sha384-/RlQG9uf0M2vcTw3CX7fbqgbj/h8wKxw7C3zu9/GxcBPRKOEcESxaxufwRXqzq6n"
+        crossorigin="anonymous"></script>
+    <script
+        src="https://cdn.datatables.net/v/bs5/jszip-3.10.1/dt-2.3.5/af-2.7.1/b-3.2.5/b-colvis-3.2.5/b-html5-3.2.5/b-print-3.2.5/cr-2.1.2/cc-1.1.1/date-1.6.1/fc-5.0.5/fh-4.0.5/kt-2.12.2/r-3.0.7/rg-1.6.0/rr-1.5.0/sc-2.4.3/sb-1.8.4/sp-2.3.5/sl-3.1.3/sr-1.4.3/datatables.min.js"
+        integrity="sha384-zf/NET8hvPk+mRPprDdTTXlv7btyUge3sBecjtUXDB+7j0aLs0Rgbh/aKdI12c1V"
+        crossorigin="anonymous"></script>
+
+    <script src="plugin_1.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
